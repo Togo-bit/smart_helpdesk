@@ -136,8 +136,6 @@ Smart-Helpdesk-Ticket-Management/
 │   ├── analytics_service.py
 │   └── streamlit_service.py
 │
-├── dsa/
-│
 ├── database/
 │   ├── schema.sql
 │   └── demo_data.sql
